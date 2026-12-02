@@ -42,4 +42,4 @@ start.bat
 
 ## Как сообщить об ошибке
 
-Создайте [Bug report](https://github.com/VadimAlekseyevich/doc-to-md-converter/issues/new/choose). Укажите Windows/Python, действия, ожидаемый и фактический результат. Удалите из логов и примеров имена пользователей, приватные документы, адреса и пароли.
+Создайте [Bug report](https://github.com/vaphe1ka/doc-to-md-converter/issues/new/choose). Укажите Windows/Python, действия, ожидаемый и фактический результат. Удалите из логов и примеров имена пользователей, приватные документы, адреса и пароли.

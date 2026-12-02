@@ -2,13 +2,13 @@
 
 **Локальный конвертер документов для Windows:** превращает DOCX и PDF в Markdown для GitHub, сохраняя изображения отдельными файлами. Не требует постоянной работы в фоне и не отправляет документы в облако.
 
-[![Windows tests](https://github.com/VadimAlekseyevich/doc-to-md-converter/actions/workflows/tests.yml/badge.svg)](https://github.com/VadimAlekseyevich/doc-to-md-converter/actions/workflows/tests.yml)
-[![Release](https://img.shields.io/github/v/release/VadimAlekseyevich/doc-to-md-converter?label=release)](https://github.com/VadimAlekseyevich/doc-to-md-converter/releases/latest)
+[![Windows tests](https://github.com/vaphe1ka/doc-to-md-converter/actions/workflows/tests.yml/badge.svg)](https://github.com/vaphe1ka/doc-to-md-converter/actions/workflows/tests.yml)
+[![Release](https://img.shields.io/github/v/release/vaphe1ka/doc-to-md-converter?label=release)](https://github.com/vaphe1ka/doc-to-md-converter/releases/latest)
 ![Windows](https://img.shields.io/badge/platform-Windows%2010%2F11-0078D4)
 ![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB)
 ![No OCR](https://img.shields.io/badge/OCR-no-orange)
 
-**[⬇ Скачать для Windows (.zip)](https://github.com/VadimAlekseyevich/doc-to-md-converter/releases/latest/download/doc-to-md-converter-v0.2.0-windows.zip)** · [Все релизы](https://github.com/VadimAlekseyevich/doc-to-md-converter/releases) · [Подробная установка](docs/INSTALL_WINDOWS.md) · [Если что-то не работает](docs/TROUBLESHOOTING.md)
+**[⬇ Скачать для Windows (.zip)](https://github.com/vaphe1ka/doc-to-md-converter/releases/latest/download/doc-to-md-converter-v0.2.0-windows.zip)** · [Все релизы](https://github.com/vaphe1ka/doc-to-md-converter/releases) · [Подробная установка](docs/INSTALL_WINDOWS.md) · [Если что-то не работает](docs/TROUBLESHOOTING.md)
 
 > **Важно:** ZIP содержит исходное Python-приложение и готовый файл запуска под Windows, а **не автономный EXE**. На первом запуске установщик проверит Python и библиотеки; для недостающих компонентов может потребоваться интернет.
 
@@ -85,7 +85,7 @@ start.bat "C:\Docs\lecture.pdf" --output "C:\Exports\special-export"
 
 ## 🤝 Разработка
 
-[Релизы](https://github.com/VadimAlekseyevich/doc-to-md-converter/releases) · [История изменений](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [Как предложить исправление](CONTRIBUTING.md) · [Обработка документов и приватность](docs/PRIVACY.md)
+[Релизы](https://github.com/vaphe1ka/doc-to-md-converter/releases) · [История изменений](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [Как предложить исправление](CONTRIBUTING.md) · [Обработка документов и приватность](docs/PRIVACY.md)
 
 ```bat
 py -3 -m pip install -e ".[dev]"

@@ -4,7 +4,7 @@
 
 ## Самый простой способ — без Git и командной строки
 
-1. Откройте [последний релиз](https://github.com/VadimAlekseyevich/doc-to-md-converter/releases/latest).
+1. Откройте [последний релиз](https://github.com/vaphe1ka/doc-to-md-converter/releases/latest).
 2. В разделе **Assets** скачайте **`doc-to-md-converter-v0.2.0-windows.zip`**. Это архив Python-приложения с файлом запуска, не готовый EXE.
 3. Нажмите правой кнопкой по загруженному ZIP → «Извлечь всё…» и выберите постоянный каталог, например `C:\Programs\`. Не запускайте `start.bat` внутри ZIP.
 4. Откройте папку `doc-to-md-converter-v0.2.0` и дважды нажмите **`start.bat`**.
@@ -32,7 +32,7 @@
 ## Если репозиторий уже клонирован
 
 ```bat
-git clone https://github.com/VadimAlekseyevich/doc-to-md-converter.git
+git clone https://github.com/vaphe1ka/doc-to-md-converter.git
 cd doc-to-md-converter
 start.bat
 ```
